@@ -1,0 +1,15 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/HpEgOM24vCZdklxkWW-7m/_buildManifest.js",
+    "static/HpEgOM24vCZdklxkWW-7m/_ssgManifest.js",
+    "static/HpEgOM24vCZdklxkWW-7m/_clientMiddlewareManifest.js"
+  ],
+  "rootMainFiles": [],
+  "rootMainFilesTree": {},
+  "pagesChunkGroupBootstrapParams": {}
+}

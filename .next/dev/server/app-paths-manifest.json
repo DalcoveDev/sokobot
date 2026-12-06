@@ -1,0 +1,10 @@
+{
+  "/api/auth/signup/route": "app/api/auth/signup/route.js",
+  "/api/shops/route": "app/api/shops/route.js",
+  "/dashboard/access/page": "app/dashboard/access/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/products/page": "app/dashboard/products/page.js",
+  "/dashboard/shops/page": "app/dashboard/shops/page.js",
+  "/page": "app/page.js",
+  "/signup/page": "app/signup/page.js"
+}

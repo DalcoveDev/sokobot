@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///D:/sokobot-complete/src/components/LogoutButton.tsx"],"sourcesContent":["\"use client\";\nimport { useRouter } from \"next/navigation\";\n\nexport default function LogoutButton() {\n  const router = useRouter();\n  async function logout() {\n    await fetch(\"/api/auth/logout\", { method: \"POST\" });\n    router.push(\"/login\");\n    router.refresh();\n  }\n  return (\n    <button onClick={logout} className=\"text-sm text-red-400 hover:text-red-300\">\n      Log out\n    </button>\n  );\n}\n"],"names":["LogoutButton","router","logout","fetch","method","push","refresh","onClick","className"],"mappings":";;;;;AACA;AADA;;;AAGe,SAASA;IACtB,MAAMC,SAAS,IAAA,+IAAS;IACxB,eAAeC;QACb,MAAMC,MAAM,oBAAoB;YAAEC,QAAQ;QAAO;QACjDH,OAAOI,IAAI,CAAC;QACZJ,OAAOK,OAAO;IAChB;IACA,qBACE,8OAAC;QAAOC,SAASL;QAAQM,WAAU;kBAA0C;;;;;;AAIjF"}}]
+}

@@ -1,0 +1,7 @@
+{"timestamp":"00:00:05.987","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:05.990","source":"Server","level":"LOG","message":"✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable."}
+{"timestamp":"00:00:05.994","source":"Server","level":"LOG","message":"✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable."}
+{"timestamp":"00:00:06.087","source":"Server","level":"ERROR","message":"Watchpack Error (initial scan): Error: EINVAL: invalid argument, lstat 'D:\\System Volume Information'"}
+{"timestamp":"00:00:14.796","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:27.666","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:20:26.890","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\D:\\\\sokobot-complete\\\\node_modules\\\\@unrs\")."}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SokoBot — Order local. Pay with MoMo. Delivered to you.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --green: #16a34a; --dark: #0f172a; --surface: #1e293b; --amber: #f59e0b; }
+    body { background: var(--dark); color: #e2e8f0; }
+  </style>
+</head>
+<body class="min-h-screen">
+  <!-- Nav -->
+  <nav class="flex items-center justify-between px-6 py-4 max-w-6xl mx-auto">
+    <div class="flex items-center gap-3">
+      <img src="/sokobot-logo.jpg" alt="SokoBot" class="w-10 h-10 rounded-lg" />
+      <span class="font-bold text-xl text-white">SokoBot</span>
+    </div>
+    <div class="flex gap-3">
+      <a href="#services" class="text-slate-300 hover:text-white">Services</a>
+      <a href="#pricing" class="text-slate-300 hover:text-white">Pricing</a>
+      <a href="#contact" class="bg-emerald-500 text-slate-900 font-bold px-4 py-2 rounded-lg">Get started</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-6 py-20 text-center">
+    <img src="/sokobot-logo.jpg" alt="SokoBot" class="w-24 h-24 mx-auto rounded-2xl mb-6" />
+    <h1 class="text-4xl md:text-6xl font-bold text-white">SokoBot</h1>
+    <p class="text-xl text-slate-300 mt-4">Order local. Pay with MoMo. Delivered to you.</p>
+    <p class="text-slate-400 mt-2 max-w-2xl mx-auto">A WhatsApp-first ordering service for Kigali and beyond. Customers order from local shops, pay with Mobile Money, and get delivery — all in chat.</p>
+    <div class="mt-8 flex gap-4 justify-center">
+      <a href="#contact" class="bg-emerald-500 text-slate-900 font-bold px-6 py-3 rounded-lg">Start selling</a>
+      <a href="#how" class="border border-emerald-500 text-emerald-400 font-bold px-6 py-3 rounded-lg">How it works</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-white text-center mb-10">Services</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <div class="text-3xl mb-3">🛒</div>
+        <h3 class="font-bold text-lg text-white mb-2">WhatsApp Ordering</h3>
+        <p class="text-slate-400 text-sm">Customers browse shops and products, build a cart, and checkout — all inside WhatsApp.</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <div class="text-3xl mb-3">💳</div>
+        <h3 class="font-bold text-lg text-white mb-2">MoMo Payments</h3>
+        <p class="text-slate-400 text-sm">Secure Mobile Money payments via Flutterwave. Auto-confirmed order status.</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <div class="text-3xl mb-3">📦</div>
+        <h3 class="font-bold text-lg text-white mb-2">Delivery Tracking</h3>
+        <p class="text-slate-400 text-sm">Delivery address capture, status updates, and order history for sellers and buyers.</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <div class="text-3xl mb-3">🏪</div>
+        <h3 class="font-bold text-lg text-white mb-2">Shop Dashboard</h3>
+        <p class="text-slate-400 text-sm">Sellers manage shops, products, stock, and orders from a simple web dashboard.</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <div class="text-3xl mb-3">📱</div>
+        <h3 class="font-bold text-lg text-white mb-2">Buyer Access Links</h3>
+        <p class="text-slate-400 text-sm">Share WhatsApp deep links and QR codes so buyers start ordering in one tap.</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <div class="text-3xl mb-3">✅</div>
+        <h3 class="font-bold text-lg text-white mb-2">Stock Checks</h3>
+        <p class="text-slate-400 text-sm">Automatic stock conflict checks prevent overselling out-of-stock items.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-white text-center mb-10">How it works</h2>
+    <div class="grid md:grid-cols-4 gap-6 text-center">
+      <div><div class="text-2xl font-bold text-emerald-400 mb-2">1</div><p class="text-slate-300">Buyer taps your WhatsApp link</p></div>
+      <div><div class="text-2xl font-bold text-emerald-400 mb-2">2</div><p class="text-slate-300">Browses shops & products in chat</p></div>
+      <div><div class="text-2xl font-bold text-emerald-400 mb-2">3</div><p class="text-slate-300">Checks out with delivery address</p></div>
+      <div><div class="text-2xl font-bold text-emerald-400 mb-2">4</div><p class="text-slate-300">Pays via MoMo, gets delivery</p></div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-white text-center mb-10">Pricing</h2>
+    <div class="max-w-md mx-auto bg-slate-800 p-8 rounded-xl text-center">
+      <p class="text-amber-400 font-bold text-sm mb-2">FREE SETUP + FIRST MONTH</p>
+      <p class="text-4xl font-bold text-white">40,000 RWF<span class="text-lg text-slate-400">/month</span></p>
+      <p class="text-slate-400 mt-4 text-sm">Includes WhatsApp bot, dashboard, MoMo payments, and buyer access links.</p>
+      <a href="#contact" class="mt-6 inline-block bg-emerald-500 text-slate-900 font-bold px-6 py-3 rounded-lg">Get started</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 py-16 text-center">
+    <h2 class="text-3xl font-bold text-white mb-4">Ready to sell on WhatsApp?</h2>
+    <p class="text-slate-400 mb-6">Contact us to set up your shop.</p>
+    <a href="https://wa.me/250788000000?text=Hi%20SokoBot%2C%20I%20want%20to%20start%20selling" class="bg-emerald-500 text-slate-900 font-bold px-6 py-3 rounded-lg">Chat on WhatsApp</a>
+  </section>
+
+  <footer class="text-center text-slate-500 text-sm py-8">
+    © SokoBot — Order local. Pay with MoMo. Delivered to you.
+  </footer>
+</body>
+</html>
